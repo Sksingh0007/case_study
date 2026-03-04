@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+passlib
+python-jose[cryptography]
+python-multipart
+python-keycloak==3.9.1
+requests
+pytest
+pytest-cov
+httpx
+python-dotenv
